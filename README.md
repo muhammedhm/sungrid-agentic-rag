@@ -5,7 +5,7 @@ An agentic RAG assistant over SunGrid Cooperative's internal knowledge base
 governance, and company updates), with a real tool call into a downstream
 eligibility-check service.
 
-![SunGrid Demo](sungrid_rag.gif)
+<img src="./sungrid_rag.gif" width="800" alt="SunGrid Demo">
 
 See [`DESIGN.md`](DESIGN.md) for the design write-up (architecture, the
 ambiguous-document handling, tradeoffs, and what I'd do next with more time).
