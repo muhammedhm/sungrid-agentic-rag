@@ -5,9 +5,7 @@ An agentic RAG assistant over SunGrid Cooperative's internal knowledge base
 governance, and company updates), with a real tool call into a downstream
 eligibility-check service.
 
-<video src="https://raw.githubusercontent.com/muhammedhm/sungrid-agentic-rag/blob/main/sungrid_rag.webm" controls width="700">
-  Your browser does not support the video tag.
-</video>
+[`/sungrid_rag.webm`](sungrid_rag.webm)
 
 See [`DESIGN.md`](DESIGN.md) for the design write-up (architecture, the
 ambiguous-document handling, tradeoffs, and what I'd do next with more time).
